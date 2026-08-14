@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- Our own stylesheet, kept in a separate file -->
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="card">
+  <p class="eyebrow">Live rates</p>
+  <h1>Currency Converter</h1>
+
+  <!-- AMOUNT INPUT -->
+  <label for="amount">Amount</label>
+  <input type="number" id="amount" class="amount-input" value="1" min="0" />
+
+  <!-- FROM / SWAP / TO ROW -->
+  <div class="row">
+    <div style="flex:1">
+      <label for="fromCurrency">From</label>
+      <select id="fromCurrency"></select>
+    </div>
+
+    <button id="swapBtn" class="swap-btn" title="Swap currencies">⇄</button>
+
+    <div style="flex:1">
+      <label for="toCurrency">To</label>
+      <select id="toCurrency"></select>
+    </div>
+  </div>
+
+  <!-- RESULT DISPLAY -->
+  <div class="result-box" id="resultBox">
+    <p class="result-amount" id="resultAmount">—</p>
+    <p class="rate-line" id="rateLine"></p>
+  </div>
+
+  <p class="updated" id="updatedLine"></p>
+</div>
+
+<!-- Our own script, kept in a separate file, loaded at the end of body -->
+<script src="index.js"></script>
+</body>
+</html>
